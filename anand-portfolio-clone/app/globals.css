@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic palette */
+:root {
+  --bg: #0b0b0b;
+  --muted: #9aa0a6;
+  --card: #0f0f0f;
+}
+
+html,body,#root,#__next { height: 100%; }
+body {
+  background: var(--bg);
+  color: #fff;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Headings */
+.heading-xl {
+  font-size: clamp(3rem, 10vw, 7rem);
+  font-weight: 800;
+  line-height: 0.9;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #222; border-radius: 999px; }
+
+/* Cursor */
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: transform 0.15s ease, background 0.15s ease;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.02);
+}
+
+/* Magnetic item */
+.magnet { transition: transform 0.18s cubic-bezier(.2,.9,.2,1); }
+
+/* Page container */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* Utilities */
+.section { padding: 6rem 0; }
